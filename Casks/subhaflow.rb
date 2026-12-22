@@ -1,6 +1,6 @@
 cask "subhaflow" do
   version "1.0.0"
-  sha256 :no_check # Replace with the SHA-256 printed by scripts/publish-release.sh on each release
+  sha256 "b4790d1799a49ac639ef3e135a86b46e55cb835a12884d0d378ce72457781ac2" # Replace with the SHA-256 printed by scripts/publish-release.sh on each release
 
   url "https://subhaflow.eacis.workers.dev/downloads/SubhaFlow-#{version}-Universal.dmg"
   name "SubhaFlow"
